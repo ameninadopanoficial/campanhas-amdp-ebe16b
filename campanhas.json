@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-01 05:00",
+  "atualizado": "2026-12-01 06:00",
   "periodo": "ultimos_7_dias",
   "campanhas": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "campanha": "REMARKETING LIVRO",
-      "gasto": 406.12,
+      "gasto": 406.14,
       "vendas": 7,
       "cpa": 58.02
     },
