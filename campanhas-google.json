@@ -1,12 +1,12 @@
 {
-  "atualizado": "2026-12-03 14:03",
+  "atualizado": "2026-12-03 16:03",
   "periodo": "ultimos_7_dias",
   "campanhas": [
     {
       "campanha": "Geração de demanda – 2026-10-08",
       "gasto": 279.23,
-      "conversoes": 3.97,
-      "cpa": 70.34
+      "conversoes": 7.97,
+      "cpa": 35.04
     }
   ],
   "anuncios": [
@@ -21,8 +21,8 @@
       "campanha": "Geração de demanda – 2026-10-08",
       "anuncio": "Anúncio 1",
       "gasto": 132.14,
-      "conversoes": 0.99,
-      "cpa": 133.47
+      "conversoes": 4.99,
+      "cpa": 26.48
     },
     {
       "campanha": "[PESQUISA] [LUCRANDO COM PANOS DE PRATO] [FRIO] Chamando",
