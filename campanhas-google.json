@@ -1,26 +1,26 @@
 {
-  "atualizado": "2026-12-15 08:03",
+  "atualizado": "2026-12-15 09:03",
   "periodo": "ultimos_7_dias",
   "campanhas": [
     {
       "campanha": "Geração de demanda – 2026-10-08",
-      "gasto": 296.55,
+      "gasto": 296.53,
       "conversoes": 1,
-      "cpa": 296.55
+      "cpa": 296.53
     }
   ],
   "anuncios": [
     {
       "campanha": "Geração de demanda – 2026-10-08",
       "anuncio": "Anúncio 1",
-      "gasto": 181.53,
+      "gasto": 181.52,
       "conversoes": 1,
-      "cpa": 181.53
+      "cpa": 181.52
     },
     {
       "campanha": "Geração de demanda – 2026-10-08",
       "anuncio": "ads-enrrugado-embutido-shorts",
-      "gasto": 115.02,
+      "gasto": 115.01,
       "conversoes": 0,
       "cpa": null
     },
