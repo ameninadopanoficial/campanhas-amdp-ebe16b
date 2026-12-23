@@ -1,18 +1,18 @@
 {
-  "atualizado": "2026-12-22 23:00",
+  "atualizado": "2026-12-23 00:00",
   "periodo": "ultimos_7_dias",
   "campanhas": [
     {
       "campanha": "FATIA VIRAIS",
-      "gasto": 482.67,
-      "vendas": 6,
-      "cpa": 80.45
+      "gasto": 483.03,
+      "vendas": 5,
+      "cpa": 96.61
     },
     {
       "campanha": "REMARKETING LIVRO",
-      "gasto": 207.16,
-      "vendas": 7,
-      "cpa": 29.59
+      "gasto": 204.41,
+      "vendas": 3,
+      "cpa": 68.14
     }
   ]
 }
