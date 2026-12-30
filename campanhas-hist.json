@@ -1,0 +1,76 @@
+{
+  "atualizado": "2026-12-30 19:13",
+  "periodo": "ultimos_90_dias",
+  "anuncios": [
+    {
+      "anuncio": "REMARKETING NOVO",
+      "campanha": "REMARKETING LIVRO",
+      "gasto": 3795.75,
+      "vendas": 66,
+      "cpa": 57.51
+    },
+    {
+      "anuncio": "FATIA REELS FEED 02",
+      "campanha": "FATIA REELS FEED",
+      "gasto": 62.13,
+      "vendas": 1,
+      "cpa": 62.13
+    },
+    {
+      "anuncio": "FATIA VIRAIS",
+      "campanha": "FATIA VIRAIS",
+      "gasto": 4475.16,
+      "vendas": 69,
+      "cpa": 64.86
+    },
+    {
+      "anuncio": "10 FATIAS | NOVO | 09",
+      "campanha": "10 FATIAS | NOVO | 09",
+      "gasto": 1593.52,
+      "vendas": 24,
+      "cpa": 66.4
+    },
+    {
+      "anuncio": "CURTO ROSA",
+      "campanha": "FATIA ANUNCIO CURTO ROSA",
+      "gasto": 1970.51,
+      "vendas": 29,
+      "cpa": 67.95
+    },
+    {
+      "anuncio": "FATIA REELS FEED 03",
+      "campanha": "FATIA REELS FEED",
+      "gasto": 69.83,
+      "vendas": 1,
+      "cpa": 69.83
+    },
+    {
+      "anuncio": "10 FATIAS | NOVO | 02",
+      "campanha": "10 FATIAS | NOVO | 02",
+      "gasto": 1173.46,
+      "vendas": 14,
+      "cpa": 83.82
+    },
+    {
+      "anuncio": "FATIA REELS FEED 04",
+      "campanha": "FATIA REELS FEED",
+      "gasto": 598.96,
+      "vendas": 7,
+      "cpa": 85.57
+    },
+    {
+      "anuncio": "10 FATIAS | NOVO | 01",
+      "campanha": "10 FATIAS | NOVO | 01",
+      "gasto": 121.02,
+      "vendas": 1,
+      "cpa": 121.02
+    },
+    {
+      "anuncio": "FATIA REELS FEED 04",
+      "campanha": "Teste — FATIA REELS FEED",
+      "gasto": 243.69,
+      "vendas": 2,
+      "cpa": 121.84
+    }
+  ]
+}
