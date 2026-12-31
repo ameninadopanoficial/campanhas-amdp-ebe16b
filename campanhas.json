@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-31 11:00",
+  "atualizado": "2026-12-31 12:00",
   "periodo": "ultimos_7_dias",
   "campanhas": [
     {
@@ -22,7 +22,7 @@
     },
     {
       "campanha": "10 FATIAS | NOVO | 09",
-      "gasto": 13.89,
+      "gasto": 13.91,
       "vendas": 0,
       "cpa": null
     }
