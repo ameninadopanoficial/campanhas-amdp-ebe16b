@@ -1,12 +1,12 @@
 {
-  "atualizado": "2026-12-31 11:03",
+  "atualizado": "2026-12-31 12:03",
   "periodo": "ultimos_7_dias",
   "campanhas": [
     {
       "campanha": "Geração de demanda – 2026-10-08",
       "gasto": 274.09,
-      "conversoes": 0,
-      "cpa": null
+      "conversoes": 0.05,
+      "cpa": 5481.8
     }
   ],
   "anuncios": [
@@ -21,8 +21,8 @@
       "campanha": "Geração de demanda – 2026-10-08",
       "anuncio": "ads-enrrugado-embutido-shorts",
       "gasto": 69.68,
-      "conversoes": 0,
-      "cpa": null
+      "conversoes": 0.05,
+      "cpa": 1393.6
     },
     {
       "campanha": "[PESQUISA] [LUCRANDO COM PANOS DE PRATO] [FRIO] Chamando",
