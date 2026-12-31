@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-31 05:00",
+  "atualizado": "2026-12-31 06:00",
   "periodo": "ultimos_7_dias",
   "campanhas": [
     {
@@ -10,15 +10,15 @@
     },
     {
       "campanha": "REMARKETING LIVRO",
-      "gasto": 214.36,
+      "gasto": 214.37,
       "vendas": 1,
-      "cpa": 214.36
+      "cpa": 214.37
     },
     {
       "campanha": "FATIA ANUNCIO CURTO ROSA",
-      "gasto": 57.87,
+      "gasto": 57.9,
       "vendas": 1,
-      "cpa": 57.87
+      "cpa": 57.9
     },
     {
       "campanha": "10 FATIAS | NOVO | 09",
