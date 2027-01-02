@@ -1,12 +1,12 @@
 {
-  "atualizado": "2027-01-02 12:03",
+  "atualizado": "2027-01-02 13:03",
   "periodo": "ultimos_7_dias",
   "campanhas": [
     {
       "campanha": "Geração de demanda – 2026-10-08",
       "gasto": 269.77,
-      "conversoes": 0.05,
-      "cpa": 5395.4
+      "conversoes": 5.05,
+      "cpa": 53.42
     }
   ],
   "anuncios": [
@@ -14,8 +14,8 @@
       "campanha": "Geração de demanda – 2026-10-08",
       "anuncio": "Anúncio 1",
       "gasto": 206.75,
-      "conversoes": 0,
-      "cpa": null
+      "conversoes": 5,
+      "cpa": 41.35
     },
     {
       "campanha": "Geração de demanda – 2026-10-08",
